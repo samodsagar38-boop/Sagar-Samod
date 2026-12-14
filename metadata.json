@@ -1,0 +1,6 @@
+{
+  "name": "Nepal ReMarket",
+  "description": "Buy smart, sell easy! Nepal's premier second-hand and brand-new marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
